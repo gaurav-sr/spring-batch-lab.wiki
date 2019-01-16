@@ -1,5 +1,7 @@
 ### hello batch
 
-* spring boot based
-* connects to h2 to configure the tables
+* spring boot based app.
+* pom dependencies
+* simple step configuration
+* @EnableBatchProcessing brings in required infrastructure.
 * uses java based configuration
